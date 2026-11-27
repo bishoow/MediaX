@@ -1,0 +1,780 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - generic:
+      - link "MediaX home" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=e7]: ediaX
+      - generic [ref=e8]:
+        - button "Menu" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]:
+            - generic [ref=e11]: Menu
+            - generic [aria-hidden] [ref=e12]: Menu
+        - link "Submit PR" [ref=e16] [cursor=pointer]:
+          - /url: /submit-press-release
+          - generic [ref=e17]:
+            - generic [ref=e18]: Submit PR
+            - generic [aria-hidden] [ref=e19]: Submit PR
+    - generic [aria-hidden]:
+      - generic:
+        - navigation:
+          - paragraph: Menu
+          - list:
+            - listitem:
+              - link:
+                - /url: /pricing
+                - generic: "01"
+                - generic: Pricing
+            - listitem:
+              - link:
+                - /url: /about
+                - generic: "02"
+                - generic: About
+            - listitem:
+              - link:
+                - /url: /feed
+                - generic: "03"
+                - generic: Feed
+            - listitem:
+              - link:
+                - /url: /blogs
+                - generic: "04"
+                - generic: Blog
+            - listitem:
+              - link:
+                - /url: /faq
+                - generic: "05"
+                - generic: FAQ
+            - listitem:
+              - link:
+                - /url: /orders/track-status
+                - generic: "06"
+                - generic: Track your order
+            - listitem:
+              - link:
+                - /url: /contact
+                - generic: "07"
+                - generic: Contact
+  - main [ref=e20]:
+    - generic [ref=e21]:
+      - generic [aria-hidden]:
+        - generic: PR Strategist
+        - generic: Editor
+      - generic [ref=e23]:
+        - paragraph [ref=e24]: Crypto press release distribution
+        - heading "Get featured in top-tier crypto media." [level=1] [ref=e25]
+        - paragraph [ref=e26]: Guaranteed press release distribution across leading crypto and mainstream outlets for Web3, DeFi and blockchain projects. Packages from $600, live in 24–48 hours.
+        - generic [ref=e27]:
+          - link "Get started" [ref=e28] [cursor=pointer]:
+            - /url: /submit-press-release
+          - link "How it works" [ref=e29] [cursor=pointer]:
+            - /url: "#how"
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - paragraph [ref=e32]: Featured in
+        - heading "Published where crypto reads" [level=2] [ref=e33]:
+          - generic [ref=e34]:
+            - generic [ref=e35]: Published
+            - generic [ref=e38]: where
+            - generic [ref=e41]: crypto
+            - strong [ref=e45]:
+              - generic [ref=e46]: reads
+        - paragraph [ref=e48]: Crypto-native newsrooms and mainstream finance outlets in one network, with every outlet named before you pay.
+      - generic [ref=e49]:
+        - generic [ref=e51]:
+          - list [ref=e52]:
+            - listitem [ref=e53]:
+              - generic [ref=e55]: CoinMarketCap
+            - listitem [ref=e56]:
+              - generic [ref=e58]: Cointelegraph
+            - listitem [ref=e59]:
+              - generic [ref=e61]: The Block
+            - listitem [ref=e62]:
+              - generic [ref=e64]: BeInCrypto
+            - listitem [ref=e65]:
+              - generic [ref=e67]: Binance
+            - listitem [ref=e68]:
+              - generic [ref=e70]: Blockonomi
+            - listitem [ref=e71]:
+              - generic [ref=e73]: Captain Altcoin
+            - listitem [ref=e74]:
+              - generic [ref=e76]: Coincu
+            - listitem [ref=e77]:
+              - generic [ref=e79]: CoinEdition
+            - listitem [ref=e80]:
+              - generic [ref=e82]: CoinJournal
+          - list [aria-hidden] [ref=e83]:
+            - listitem [ref=e84]:
+              - generic [ref=e86]: CoinMarketCap
+            - listitem [ref=e87]:
+              - generic [ref=e89]: Cointelegraph
+            - listitem [ref=e90]:
+              - generic [ref=e92]: The Block
+            - listitem [ref=e93]:
+              - generic [ref=e95]: BeInCrypto
+            - listitem [ref=e96]:
+              - generic [ref=e98]: Binance
+            - listitem [ref=e99]:
+              - generic [ref=e101]: Blockonomi
+            - listitem [ref=e102]:
+              - generic [ref=e104]: Captain Altcoin
+            - listitem [ref=e105]:
+              - generic [ref=e107]: Coincu
+            - listitem [ref=e108]:
+              - generic [ref=e110]: CoinEdition
+            - listitem [ref=e111]:
+              - generic [ref=e113]: CoinJournal
+        - generic [ref=e115]:
+          - list [ref=e116]:
+            - listitem [ref=e117]:
+              - generic [ref=e119]: AP News
+            - listitem [ref=e120]:
+              - generic [ref=e122]: Business Insider
+            - listitem [ref=e123]:
+              - generic [ref=e125]: Analytics Insight
+            - listitem [ref=e126]:
+              - generic [ref=e128]: Benzinga
+            - listitem [ref=e129]:
+              - generic [ref=e131]: Fox8
+            - listitem [ref=e132]:
+              - generic [ref=e134]: Hackernoon
+            - listitem [ref=e135]:
+              - generic [ref=e137]: Investing.com
+            - listitem [ref=e138]:
+              - generic [ref=e140]: StreetInsider
+            - listitem [ref=e141]:
+              - generic [ref=e143]: TechBullion
+          - list [aria-hidden] [ref=e144]:
+            - listitem [ref=e145]:
+              - generic [ref=e147]: AP News
+            - listitem [ref=e148]:
+              - generic [ref=e150]: Business Insider
+            - listitem [ref=e151]:
+              - generic [ref=e153]: Analytics Insight
+            - listitem [ref=e154]:
+              - generic [ref=e156]: Benzinga
+            - listitem [ref=e157]:
+              - generic [ref=e159]: Fox8
+            - listitem [ref=e160]:
+              - generic [ref=e162]: Hackernoon
+            - listitem [ref=e163]:
+              - generic [ref=e165]: Investing.com
+            - listitem [ref=e166]:
+              - generic [ref=e168]: StreetInsider
+            - listitem [ref=e169]:
+              - generic [ref=e171]: TechBullion
+      - link "See all outlets" [ref=e174] [cursor=pointer]:
+        - /url: /media-outlets
+    - generic [ref=e178]:
+      - generic [ref=e179]:
+        - heading "Choose your package" [level=2] [ref=e180]:
+          - generic [ref=e181]:
+            - generic [ref=e182]: Choose
+            - generic [ref=e185]: your
+            - generic [ref=e188]: package
+        - paragraph [ref=e191]: Every package guarantees publication. Tap one to see exactly where you’ll be featured.
+      - generic [ref=e192]:
+        - list [ref=e193]:
+          - listitem [ref=e194]:
+            - generic [ref=e198]:
+              - generic [ref=e199]: Guaranteed placement
+              - generic [ref=e200]: On every outlet in your package.
+          - listitem [ref=e201]:
+            - generic [ref=e205]:
+              - generic [ref=e206]: Editorial assistance
+              - generic [ref=e207]: Our editors polish your release.
+          - listitem [ref=e208]:
+            - generic [ref=e213]:
+              - generic [ref=e214]: Live in 24–48 hours
+              - generic [ref=e215]: From approval to publication.
+          - listitem [ref=e216]:
+            - generic [ref=e220]:
+              - generic [ref=e221]: Metric reports
+              - generic [ref=e222]: Live links, reach and audience.
+        - generic [ref=e223]:
+          - article [ref=e224]:
+            - generic [ref=e225]:
+              - generic [ref=e226]:
+                - heading "Lite." [level=3] [ref=e227]
+                - generic [ref=e228]: ✦ Most Selling
+              - paragraph [ref=e229]: Best for first announcements that need mainstream credibility.
+              - paragraph [ref=e230]:
+                - superscript [ref=e231]: $
+                - text: "600"
+              - paragraph [ref=e232]: One-off payment per release ·
+              - generic [ref=e233]:
+                - generic [ref=e234]:
+                  - term [ref=e235]: 500+
+                  - definition [ref=e236]: guaranteed publications
+                - generic [ref=e237]:
+                  - term [ref=e238]: "11"
+                  - definition [ref=e239]: outlets
+                - generic [ref=e241]:
+                  - term [ref=e242]: 14.3M
+                  - definition [ref=e243]: est. reach
+                - generic [ref=e245]:
+                  - term [ref=e246]: 24–48h
+                  - definition [ref=e247]: to go live
+              - link "Choose Lite" [ref=e248] [cursor=pointer]:
+                - /url: /submit-press-release?package=lite
+                - text: Choose Lite
+                - generic [aria-hidden] [ref=e249]: →
+            - generic [ref=e250]:
+              - paragraph [ref=e251]:
+                - generic [ref=e252]: Where you’ll be published
+                - emphasis [ref=e253]: 11 named outlets
+              - list [ref=e254]:
+                - listitem [ref=e255]:
+                  - generic [ref=e257]: Business Insider
+                  - generic [ref=e258]: Finance
+                - listitem [ref=e259]:
+                  - generic [ref=e261]: AP News
+                  - generic [ref=e262]: Finance
+                - listitem [ref=e263]:
+                  - generic [ref=e265]: Benzinga
+                  - generic [ref=e266]: Finance
+              - button "View all 11 outlets" [ref=e267] [cursor=pointer]:
+                - text: View all 11 outlets
+                - generic [aria-hidden] [ref=e268]: →
+          - article [ref=e269]:
+            - generic [ref=e270]:
+              - heading "Growth." [level=3] [ref=e272]
+              - paragraph [ref=e273]: Best for project updates, partnerships and early launches.
+              - paragraph [ref=e274]:
+                - superscript [ref=e275]: $
+                - text: 1,500
+              - paragraph [ref=e276]: One-off payment per release ·
+              - generic [ref=e277]:
+                - generic [ref=e278]:
+                  - term [ref=e279]: 500+
+                  - definition [ref=e280]: guaranteed publications
+                - generic [ref=e281]:
+                  - term [ref=e282]: "18"
+                  - definition [ref=e283]: outlets
+                - generic [ref=e285]:
+                  - term [ref=e286]: 17.2M
+                  - definition [ref=e287]: est. reach
+                - generic [ref=e289]:
+                  - term [ref=e290]: 24–48h
+                  - definition [ref=e291]: to go live
+              - link "Choose Growth" [ref=e292] [cursor=pointer]:
+                - /url: /submit-press-release?package=growth
+                - text: Choose Growth
+                - generic [aria-hidden] [ref=e293]: →
+            - generic [ref=e294]:
+              - paragraph [ref=e295]:
+                - generic [ref=e296]: Where you’ll be published
+                - emphasis [ref=e297]: 18 named outlets
+              - list [ref=e298]:
+                - listitem [ref=e299]:
+                  - generic [ref=e301]: Investing.com
+                  - generic [ref=e302]: Finance
+                - listitem [ref=e303]:
+                  - generic [ref=e305]: Hackernoon
+                  - generic [ref=e306]: Crypto
+              - button "View all 18 outlets" [ref=e307] [cursor=pointer]:
+                - text: View all 18 outlets
+                - generic [aria-hidden] [ref=e308]: →
+          - article [ref=e309]:
+            - generic [ref=e310]:
+              - generic [ref=e311]:
+                - heading "Pro." [level=3] [ref=e312]
+                - generic [ref=e313]: ✦ Popular
+              - paragraph [ref=e314]: Best for token launches, exchange listings and funding news.
+              - paragraph [ref=e315]:
+                - superscript [ref=e316]: $
+                - text: 3,500
+              - paragraph [ref=e317]: One-off payment per release ·
+              - generic [ref=e318]:
+                - generic [ref=e319]:
+                  - term [ref=e320]: 550+
+                  - definition [ref=e321]: guaranteed publications
+                - generic [ref=e322]:
+                  - term [ref=e323]: "27"
+                  - definition [ref=e324]: outlets
+                - generic [ref=e326]:
+                  - term [ref=e327]: 17.3M
+                  - definition [ref=e328]: est. reach
+                - generic [ref=e330]:
+                  - term [ref=e331]: 24–48h
+                  - definition [ref=e332]: to go live
+              - link "Choose Pro" [ref=e333] [cursor=pointer]:
+                - /url: /submit-press-release?package=pro
+                - text: Choose Pro
+                - generic [aria-hidden] [ref=e334]: →
+            - generic [ref=e335]:
+              - paragraph [ref=e336]:
+                - generic [ref=e337]: Where you’ll be published
+                - emphasis [ref=e338]: 27 named outlets
+              - list [ref=e339]:
+                - listitem [ref=e340]:
+                  - generic [ref=e342]: BeInCrypto
+                  - generic [ref=e343]: Crypto
+                - listitem [ref=e344]:
+                  - generic [ref=e346]: U.Today
+                  - generic [ref=e347]: Crypto
+                - listitem [ref=e348]:
+                  - generic [ref=e350]: The Defiant
+                  - generic [ref=e351]: Crypto
+              - button "View all 27 outlets" [ref=e352] [cursor=pointer]:
+                - text: View all 27 outlets
+                - generic [aria-hidden] [ref=e353]: →
+          - article [ref=e354]:
+            - generic [ref=e355]:
+              - generic [ref=e356]:
+                - heading "Premium Tier‑1." [level=3] [ref=e357]
+                - generic [ref=e358]: ✦ Recommended
+              - paragraph [ref=e359]: Best for major launches that need top-tier crypto coverage.
+              - paragraph [ref=e360]:
+                - superscript [ref=e361]: $
+                - text: 7,500
+              - paragraph [ref=e362]: One-off payment per release ·
+              - generic [ref=e363]:
+                - generic [ref=e364]:
+                  - term [ref=e365]: 550+
+                  - definition [ref=e366]: guaranteed publications
+                - generic [ref=e367]:
+                  - term [ref=e368]: "19"
+                  - definition [ref=e369]: outlets
+                - generic [ref=e371]:
+                  - term [ref=e372]: 14.3M
+                  - definition [ref=e373]: est. reach
+                - generic [ref=e375]:
+                  - term [ref=e376]: 24–48h
+                  - definition [ref=e377]: to go live
+              - link "Choose Premium Tier-1" [ref=e378] [cursor=pointer]:
+                - /url: /submit-press-release?package=premium-tier-1
+                - text: Choose Premium Tier-1
+                - generic [aria-hidden] [ref=e379]: →
+            - generic [ref=e380]:
+              - paragraph [ref=e381]:
+                - generic [ref=e382]: Where you’ll be published
+                - emphasis [ref=e383]: 19 named outlets
+              - list [ref=e384]:
+                - listitem [ref=e385]:
+                  - generic [ref=e387]: Cointelegraph
+                  - generic [ref=e388]: Crypto
+                - listitem [ref=e389]:
+                  - generic [ref=e391]: The Block
+                  - generic [ref=e392]: Crypto
+              - button "View all 19 outlets" [ref=e393] [cursor=pointer]:
+                - text: View all 19 outlets
+                - generic [aria-hidden] [ref=e394]: →
+          - article [ref=e395]:
+            - generic [ref=e396]:
+              - generic [ref=e397]:
+                - heading "Ultimate." [level=3] [ref=e398]
+                - generic [ref=e399]: ✦ Top
+              - paragraph [ref=e400]: Best for flagship announcements that need maximum reach.
+              - paragraph [ref=e401]:
+                - superscript [ref=e402]: $
+                - text: 14,500
+              - paragraph [ref=e403]: One-off payment per release ·
+              - generic [ref=e404]:
+                - generic [ref=e405]:
+                  - term [ref=e406]: 600+
+                  - definition [ref=e407]: guaranteed publications
+                - generic [ref=e408]:
+                  - term [ref=e409]: "21"
+                  - definition [ref=e410]: outlets
+                - generic [ref=e412]:
+                  - term [ref=e413]: 14.6M
+                  - definition [ref=e414]: est. reach
+                - generic [ref=e416]:
+                  - term [ref=e417]: 24–48h
+                  - definition [ref=e418]: to go live
+              - link "Choose Ultimate" [ref=e419] [cursor=pointer]:
+                - /url: /submit-press-release?package=ultimate
+                - text: Choose Ultimate
+                - generic [aria-hidden] [ref=e420]: →
+            - generic [ref=e421]:
+              - paragraph [ref=e422]:
+                - generic [ref=e423]: Where you’ll be published
+                - emphasis [ref=e424]: 21 named outlets
+              - list [ref=e425]:
+                - listitem [ref=e426]:
+                  - generic [ref=e428]: Cointelegraph
+                  - generic [ref=e429]: Crypto
+                - listitem [ref=e430]:
+                  - generic [aria-hidden] [ref=e431]: C
+                  - generic [ref=e432]: CoinDesk
+                  - generic [ref=e433]: Crypto
+                - listitem [ref=e434]:
+                  - generic [ref=e436]: The Block
+                  - generic [ref=e437]: Crypto
+                - listitem [ref=e438]:
+                  - generic [ref=e440]: BeInCrypto
+                  - generic [ref=e441]: Crypto
+              - button "View all 21 outlets" [ref=e442] [cursor=pointer]:
+                - text: View all 21 outlets
+                - generic [aria-hidden] [ref=e443]: →
+        - link "Compare every package" [ref=e445] [cursor=pointer]:
+          - /url: /pricing#compare
+    - generic [ref=e447]:
+      - generic [ref=e448]:
+        - generic [ref=e449]:
+          - paragraph [ref=e450]: Services
+          - heading "PR that builds trust" [level=2] [ref=e451]:
+            - generic [ref=e452]:
+              - generic [ref=e453]: PR
+              - generic [ref=e456]: that
+              - generic [ref=e459]: builds
+              - strong [ref=e463]:
+                - generic [ref=e464]: trust
+        - paragraph [ref=e466]: Expert storytelling, targeted outreach and strong media relationships, so your project earns credibility, investors and coverage where it counts.
+      - generic [ref=e467]:
+        - list [ref=e468]:
+          - listitem [ref=e469]:
+            - button "01 Crypto press releases" [expanded] [ref=e470] [cursor=pointer]:
+              - generic [ref=e471]: "01"
+              - generic [ref=e472]: Crypto press releases
+              - generic [aria-hidden] [ref=e473]: →
+          - listitem [ref=e474]:
+            - button "02 Media relations" [ref=e475] [cursor=pointer]:
+              - generic [ref=e476]: "02"
+              - generic [ref=e477]: Media relations
+              - generic [aria-hidden] [ref=e478]: →
+          - listitem [ref=e479]:
+            - button "03 Branding & communications" [ref=e480] [cursor=pointer]:
+              - generic [ref=e481]: "03"
+              - generic [ref=e482]: Branding & communications
+              - generic [aria-hidden] [ref=e483]: →
+          - listitem [ref=e484]:
+            - button "04 Organic coverage" [ref=e485] [cursor=pointer]:
+              - generic [ref=e486]: "04"
+              - generic [ref=e487]: Organic coverage
+              - generic [aria-hidden] [ref=e488]: →
+          - listitem [ref=e489]:
+            - button "05 Influencer marketing" [ref=e490] [cursor=pointer]:
+              - generic [ref=e491]: "05"
+              - generic [ref=e492]: Influencer marketing
+              - generic [aria-hidden] [ref=e493]: →
+          - listitem [ref=e494]:
+            - button "06 Link building & SEO" [ref=e495] [cursor=pointer]:
+              - generic [ref=e496]: "06"
+              - generic [ref=e497]: Link building & SEO
+              - generic [aria-hidden] [ref=e498]: →
+        - article [ref=e500]:
+          - generic [ref=e501]:
+            - paragraph [ref=e502]:
+              - generic [ref=e503]: Service 01
+              - generic [ref=e504]: / 06
+            - heading "Crypto press releases" [level=3] [ref=e505]
+            - paragraph [ref=e506]: We write, polish and distribute your announcement across top-tier crypto and mainstream media — token launches, funding rounds, listings and rebrands.
+            - paragraph [ref=e507]: Best for
+            - list [ref=e508]:
+              - listitem [ref=e509]: Token launches
+              - listitem [ref=e510]: Funding rounds
+              - listitem [ref=e511]: Listings
+            - link "Explore crypto press releases" [ref=e512] [cursor=pointer]:
+              - /url: /crypto-press-release
+              - text: Explore crypto press releases
+              - generic [aria-hidden] [ref=e513]: →
+    - generic [ref=e586]:
+      - paragraph [ref=e587]: Process
+      - heading "How it works" [level=2] [ref=e588]:
+        - generic [ref=e589]:
+          - generic [ref=e590]: How
+          - generic [ref=e593]: it
+          - generic [ref=e596]: works
+      - generic [ref=e599]:
+        - generic [ref=e600]:
+          - generic [ref=e601]: "01"
+          - heading "Choose Your Package" [level=3] [ref=e602]
+          - paragraph [ref=e603]: Select a plan that aligns with your budget and goals, or customize your distribution by picking individual publishers.
+        - generic [ref=e604]:
+          - generic [ref=e605]: "02"
+          - heading "Submit Your Press Release" [level=3] [ref=e606]
+          - paragraph [ref=e607]: Share your story, and we’ll ensure it reaches the right audience with maximum visibility.
+        - generic [ref=e608]:
+          - generic [ref=e609]: "03"
+          - heading "Get Published Fast" [level=3] [ref=e610]
+          - paragraph [ref=e611]: Your release goes out to top Web3 media outlets within 24 to 48 hours of your approval, expanding your reach.
+        - generic [ref=e612]:
+          - generic [ref=e613]: "04"
+          - heading "Track & Measure Success" [level=3] [ref=e614]
+          - paragraph [ref=e615]: Measure your press release performance with our metric reports, giving you clear insights into your campaign’s impact.
+    - generic [ref=e618]:
+      - generic [ref=e619]:
+        - generic [ref=e620]:
+          - paragraph [ref=e621]: Why MediaX
+          - heading "Coverage you can count on" [level=2] [ref=e622]:
+            - generic [ref=e623]:
+              - generic [ref=e624]: Coverage
+              - generic [ref=e627]: you
+              - generic [ref=e630]: can
+              - strong [ref=e634]:
+                - generic [ref=e635]: count
+              - strong [ref=e638]:
+                - generic [ref=e639]: "on"
+        - generic [ref=e641]:
+          - paragraph [ref=e642]: Launches don’t wait, and neither do we. Guaranteed placements, named outlets and a report after every release.
+          - link "Get started" [ref=e644] [cursor=pointer]:
+            - /url: /submit-press-release
+            - text: Get started
+            - generic [aria-hidden] [ref=e645]: →
+      - generic [ref=e646]:
+        - generic [ref=e647]:
+          - term [ref=e648]:
+            - generic [ref=e649]: 0+
+          - definition [ref=e650]: Crypto and Web3 projects served
+        - generic [ref=e651]:
+          - term [ref=e652]:
+            - generic [ref=e653]: 0+
+          - definition [ref=e654]: Guaranteed publications in every package
+        - generic [ref=e655]:
+          - term [ref=e656]: "0"
+          - definition [ref=e657]: Premium crypto and finance outlets
+        - generic [ref=e658]:
+          - term [ref=e659]:
+            - generic [ref=e660]: <0h
+          - definition [ref=e661]: From approval to live coverage
+      - generic [ref=e662]:
+        - generic [ref=e663]:
+          - generic [ref=e664]: "01"
+          - heading "Guaranteed, in writing" [level=3] [ref=e665]
+          - paragraph [ref=e666]: Every package guarantees a minimum number of live publications. If it’s on your package, it gets published.
+        - generic [ref=e667]:
+          - generic [ref=e668]: "02"
+          - heading "Crypto-native editors" [level=3] [ref=e669]
+          - paragraph [ref=e670]: Our team knows tokenomics, audits and listings, so your release reads like news — not an ad.
+        - generic [ref=e671]:
+          - generic [ref=e672]: "03"
+          - heading "Transparent pricing" [level=3] [ref=e673]
+          - paragraph [ref=e674]: Public packages from $600, with every outlet named before you pay. No retainers, no surprises.
+        - generic [ref=e675]:
+          - generic [ref=e676]: "04"
+          - heading "Proof after every campaign" [level=3] [ref=e677]
+          - paragraph [ref=e678]: A metric report with live URLs, reach and audience data you can share with your team and investors.
+    - generic [ref=e680]:
+      - paragraph [ref=e681]: Clients
+      - heading "0+ crypto and Web3 projects trust MediaX" [level=2] [ref=e682]:
+        - generic [ref=e683]: 0+
+        - text: crypto and Web3 projects trust MediaX
+      - generic [ref=e685]:
+        - generic [ref=e687]:
+          - figure "Eric — Chief Marketing Officer, UXLINK" [ref=e688]:
+            - blockquote [ref=e689]: “Partnering with MediaX significantly elevated our brand visibility across both crypto-native and mainstream media outlets. Their team demonstrated exceptional strategic insight, securing high-impact placements that aligned perfectly with our campaign goals. The quality of service and value for cost is truly unmatched in the industry.”
+          - figure [aria-hidden] [ref=e691]:
+            - blockquote [ref=e692]: “MediaX has set a new standard for PR execution in the Web3 space. Their deep industry expertise, proactive communication, and ability to deliver top-tier coverage contributed directly to a measurable increase in investor engagement and brand credibility. They are, without question, one of the best PR agencies in the market today.”
+            - generic [ref=e693]: Igor — Founder, Rivalz Network
+          - figure [aria-hidden] [ref=e694]:
+            - blockquote [ref=e695]: “From strategic messaging to premium media placements on platforms like Yahoo Finance and Cointelegraph, MediaX executed flawlessly. Their tailored approach, rapid turnaround, and competitive pricing make them an invaluable partner for any blockchain project seeking meaningful exposure.”
+            - generic [ref=e696]: Camila Cabello — Marketing Manager, XT Exchange & XT Labs
+          - figure [aria-hidden] [ref=e697]:
+            - blockquote [ref=e698]: “Our experience with MediaX exceeded expectations at every level. Their ability to position our brand across respected crypto and mainstream channels brought immediate traction and long-term value. Their professionalism, efficiency, and commitment to excellence truly set them apart.”
+            - generic [ref=e699]: Serena — Marketing Manager, BTSE Exchange
+          - figure [aria-hidden] [ref=e700]:
+            - blockquote [ref=e701]: “MediaX delivers a rare combination of strategic expertise, deep media relationships, and exceptional service. They helped us establish a strong market presence in a highly competitive space, and their pricing remains the most competitive among top-tier agencies. Highly recommended for any project serious about growth.”
+            - generic [ref=e702]: Karen — Head of Marketing, CoinEX Exchange
+          - figure [aria-hidden] [ref=e703]:
+            - blockquote [ref=e704]: “Partnering with MediaX significantly elevated our brand visibility across both crypto-native and mainstream media outlets. Their team demonstrated exceptional strategic insight, securing high-impact placements that aligned perfectly with our campaign goals. The quality of service and value for cost is truly unmatched in the industry.”
+            - generic [ref=e705]: Eric — Chief Marketing Officer, UXLINK
+        - generic [ref=e706]:
+          - button "Previous testimonial" [ref=e707] [cursor=pointer]: ←
+          - generic [ref=e708]: 01 / 05
+          - button "Next testimonial" [ref=e709] [cursor=pointer]: →
+    - generic [ref=e785]:
+      - paragraph [ref=e786]: FAQ
+      - generic [ref=e787]:
+        - heading "Questions before you buy?" [level=2] [ref=e788]:
+          - generic [ref=e789]:
+            - generic [ref=e790]: Questions
+            - generic [ref=e793]: before
+            - generic [ref=e796]: you
+            - generic [ref=e799]: buy?
+        - paragraph [ref=e802]: Book a 30-minute call and we’ll help you choose.
+        - link "Book a call" [ref=e804] [cursor=pointer]:
+          - /url: https://calendly.com/mediaxagency/30min
+      - generic [ref=e808]:
+        - generic [ref=e809]:
+          - button "01 What is a crypto press release?" [expanded] [ref=e810] [cursor=pointer]:
+            - generic [ref=e811]: "01"
+            - generic [ref=e812]: What is a crypto press release?
+          - paragraph [ref=e816]: A crypto press release is a short news-style article that announces something important about your Web3 or blockchain project. It is published across trusted crypto media sites to increase visibility and credibility.
+        - generic [ref=e817]:
+          - button "02 How does MediaX work?" [ref=e818] [cursor=pointer]:
+            - generic [ref=e819]: "02"
+            - generic [ref=e820]: How does MediaX work?
+          - paragraph [ref=e822]: Choose a plan, submit your press release or let us write it for you, and we will distribute it through our crypto PR distribution network. After it is live, we will send you a report with all placements and metrics.
+        - generic [ref=e823]:
+          - button "03 Where will my press release be published?" [ref=e824] [cursor=pointer]:
+            - generic [ref=e825]: "03"
+            - generic [ref=e826]: Where will my press release be published?
+          - paragraph [ref=e828]: Depending on your package, it will appear on outlets such as Cointelegraph, The Block, Decrypt, Bitcoin.com, Business Insider and AP News, plus hundreds of syndicated sites. Each package card lists its outlets, and the full network is on our Publications page.
+        - generic [ref=e829]:
+          - button "04 How much does a crypto press release cost?" [ref=e830] [cursor=pointer]:
+            - generic [ref=e831]: "04"
+            - generic [ref=e832]: How much does a crypto press release cost?
+          - paragraph [ref=e834]: Pricing depends on the package you choose, and current prices are on our pricing page. Every plan includes guaranteed publications, editorial assistance, SEO optimization and a metric report. Ask us about bulk pricing or a custom quote.
+        - button "Show all 10 questions" [ref=e835] [cursor=pointer]
+  - contentinfo [ref=e836]:
+    - generic [ref=e837]:
+      - heading "Ready to get featured?" [level=2] [ref=e838]:
+        - generic [ref=e839]:
+          - generic [ref=e840]: Ready
+          - generic [ref=e843]: to
+        - generic [ref=e846]:
+          - generic [ref=e847]: get
+          - strong [ref=e851]:
+            - generic [ref=e852]: featured?
+      - paragraph [ref=e854]: Get in touch with our crypto PR team and get your project up and running. We’ll get back to you within 24 hours.
+      - generic [ref=e855]:
+        - link "Get started" [ref=e856] [cursor=pointer]:
+          - /url: /submit-press-release
+          - generic [ref=e857]:
+            - generic [ref=e858]: Get started
+            - generic [aria-hidden] [ref=e859]: Get started
+        - link "Book a call" [ref=e860] [cursor=pointer]:
+          - /url: https://calendly.com/mediaxagency/30min
+          - generic [ref=e861]:
+            - generic [ref=e862]: Book a call
+            - generic [aria-hidden] [ref=e863]: Book a call
+      - generic [ref=e864]:
+        - generic [ref=e865]:
+          - img "MediaX" [ref=e866]:
+            - generic [aria-hidden] [ref=e867]: ediaX
+          - paragraph [ref=e868]: MediaX is a crypto PR and marketing agency that has helped 1,400+ Web3, DeFi, NFT and metaverse projects get featured in the media their users and investors read.
+          - paragraph [ref=e869]: MediaX PR Agency LLPSheikh Rashid TowerSheikh Zayed Road, Dubai, UAE
+        - generic [ref=e870]:
+          - heading "Company" [level=4] [ref=e871]
+          - list [ref=e872]:
+            - listitem [ref=e873]:
+              - link "About" [ref=e874] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e875]:
+              - link "Team" [ref=e876] [cursor=pointer]:
+                - /url: /team
+            - listitem [ref=e877]:
+              - link "Feed" [ref=e878] [cursor=pointer]:
+                - /url: /feed
+            - listitem [ref=e879]:
+              - link "Publications" [ref=e880] [cursor=pointer]:
+                - /url: /publications
+            - listitem [ref=e881]:
+              - link "Blogs" [ref=e882] [cursor=pointer]:
+                - /url: /blogs
+            - listitem [ref=e883]:
+              - link "Newsroom" [ref=e884] [cursor=pointer]:
+                - /url: /newsroom
+            - listitem [ref=e885]:
+              - link "Verify team" [ref=e886] [cursor=pointer]:
+                - /url: /verify-team
+        - generic [ref=e887]:
+          - heading "Get started" [level=4] [ref=e888]
+          - list [ref=e889]:
+            - listitem [ref=e890]:
+              - link "Pricing" [ref=e891] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e892]:
+              - link "Media outlets" [ref=e893] [cursor=pointer]:
+                - /url: /media-outlets
+            - listitem [ref=e894]:
+              - link "Submit a press release" [ref=e895] [cursor=pointer]:
+                - /url: /submit-press-release
+            - listitem [ref=e896]:
+              - link "Drop a press release" [ref=e897] [cursor=pointer]:
+                - /url: /drop-press-release
+            - listitem [ref=e898]:
+              - link "Crypto press release" [ref=e899] [cursor=pointer]:
+                - /url: /crypto-press-release
+            - listitem [ref=e900]:
+              - link "Best crypto PR agency" [ref=e901] [cursor=pointer]:
+                - /url: /best-crypto-pr-agency
+            - listitem [ref=e902]:
+              - link "Industry" [ref=e903] [cursor=pointer]:
+                - /url: /industry
+            - listitem [ref=e904]:
+              - link "FAQ" [ref=e905] [cursor=pointer]:
+                - /url: /faq
+        - generic [ref=e906]:
+          - heading "PR services" [level=4] [ref=e907]
+          - list [ref=e908]:
+            - listitem [ref=e909]:
+              - link "Crypto Exchange PR" [ref=e910] [cursor=pointer]:
+                - /url: /pr/crypto-exchange-pr
+            - listitem [ref=e911]:
+              - link "Crypto Press Release" [ref=e912] [cursor=pointer]:
+                - /url: /pr/crypto-press-release
+            - listitem [ref=e913]:
+              - link "DeFi Press Release" [ref=e914] [cursor=pointer]:
+                - /url: /pr/de-fi-press-release
+            - listitem [ref=e915]:
+              - link "Fintech PR" [ref=e916] [cursor=pointer]:
+                - /url: /pr/fintech-pr
+            - listitem [ref=e917]:
+              - link "Web3 Press Release" [ref=e918] [cursor=pointer]:
+                - /url: /pr/web3-press-release
+        - generic [ref=e919]:
+          - heading "Marketing services" [level=4] [ref=e920]
+          - list [ref=e921]:
+            - listitem [ref=e922]:
+              - link "Crypto Influencer Marketing" [ref=e923] [cursor=pointer]:
+                - /url: /mk/crypto-influencer-marketing
+            - listitem [ref=e924]:
+              - link "Crypto Link Building" [ref=e925] [cursor=pointer]:
+                - /url: /mk/crypto-link-building
+            - listitem [ref=e926]:
+              - link "Press Release Distributions" [ref=e927] [cursor=pointer]:
+                - /url: /mk/press-release-distributions
+            - listitem [ref=e928]:
+              - link "Twitter Influencers" [ref=e929] [cursor=pointer]:
+                - /url: /mk/twitter-influencers
+            - listitem [ref=e930]:
+              - link "YouTube Influencers for Crypto" [ref=e931] [cursor=pointer]:
+                - /url: /mk/you-tube-influencers-for-crypto
+        - generic [ref=e932]:
+          - heading "Sectors" [level=4] [ref=e933]
+          - list [ref=e934]:
+            - listitem [ref=e935]:
+              - link "DeFi Marketing" [ref=e936] [cursor=pointer]:
+                - /url: /sc/de-fi-marketing
+            - listitem [ref=e937]:
+              - link "GameFi Marketing" [ref=e938] [cursor=pointer]:
+                - /url: /sc/game-fi-marketing
+            - listitem [ref=e939]:
+              - link "ICO Marketing" [ref=e940] [cursor=pointer]:
+                - /url: /sc/ico-marketing
+            - listitem [ref=e941]:
+              - link "IDO Marketing" [ref=e942] [cursor=pointer]:
+                - /url: /sc/ido-marketing
+            - listitem [ref=e943]:
+              - link "Metaverse Marketing" [ref=e944] [cursor=pointer]:
+                - /url: /sc/metaverse-marketing
+            - listitem [ref=e945]:
+              - link "P2E Marketing" [ref=e946] [cursor=pointer]:
+                - /url: /sc/p2-e-marketing
+            - listitem [ref=e947]:
+              - link "Web3 Marketing Services" [ref=e948] [cursor=pointer]:
+                - /url: /sc/web3-marketing-services
+        - generic [ref=e949]:
+          - heading "Get in touch" [level=4] [ref=e950]
+          - list [ref=e951]:
+            - listitem [ref=e952]:
+              - link "Contact us" [ref=e953] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=e954]:
+              - link "Track your order" [ref=e955] [cursor=pointer]:
+                - /url: /orders/track-status
+            - listitem [ref=e956]:
+              - link "Book a call" [ref=e957] [cursor=pointer]:
+                - /url: https://calendly.com/mediaxagency/30min
+            - listitem [ref=e958]:
+              - link "contact@mediax.agency" [ref=e959] [cursor=pointer]:
+                - /url: mailto:contact@mediax.agency
+            - listitem [ref=e960]:
+              - link "Telegram" [ref=e961] [cursor=pointer]:
+                - /url: https://t.me/MediaxPR
+            - listitem [ref=e962]:
+              - link "X" [ref=e963] [cursor=pointer]:
+                - /url: https://x.com/AgencyMediax
+            - listitem [ref=e964]:
+              - link "LinkedIn" [ref=e965] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/mediax-agencyy/
+      - generic [ref=e966]:
+        - generic [ref=e967]: © 2026 MediaX Agency. All rights reserved.
+        - generic [ref=e968]:
+          - link "Terms" [ref=e969] [cursor=pointer]:
+            - /url: /terms-condition
+          - text: ·
+          - link "Privacy" [ref=e970] [cursor=pointer]:
+            - /url: /privacy

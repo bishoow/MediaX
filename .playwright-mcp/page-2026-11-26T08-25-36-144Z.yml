@@ -1,0 +1,133 @@
+- generic [active] [ref=f6e1]:
+  - banner:
+    - generic:
+      - link "MediaX home" [ref=f6e2] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f6e3]: ediaX
+      - button "Menu" [ref=f6e5] [cursor=pointer]:
+        - generic [ref=f6e6]:
+          - generic [ref=f6e7]: Menu
+          - generic [aria-hidden] [ref=f6e8]: Menu
+    - generic [aria-hidden]:
+      - generic:
+        - navigation:
+          - paragraph: Menu
+          - list:
+            - listitem:
+              - link:
+                - /url: /pricing
+                - generic: "01"
+                - generic: Pricing
+            - listitem:
+              - link:
+                - /url: /about
+                - generic: "02"
+                - generic: About
+            - listitem:
+              - link:
+                - /url: /feed
+                - generic: "03"
+                - generic: Feed
+            - listitem:
+              - link:
+                - /url: /blogs
+                - generic: "04"
+                - generic: Blog
+            - listitem:
+              - link:
+                - /url: /faq
+                - generic: "05"
+                - generic: FAQ
+            - listitem:
+              - link:
+                - /url: /orders/track-status
+                - generic: "06"
+                - generic: Track your order
+            - listitem:
+              - link:
+                - /url: /contact
+                - generic: "07"
+                - generic: Contact
+          - link:
+            - /url: /submit-press-release
+            - text: Submit PR
+  - main [ref=f6e12]:
+    - generic [ref=f6e16]:
+      - navigation [ref=f6e17]:
+        - link "Home/" [ref=f6e18] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f6e19]: Order status
+      - heading "Track your order" [level=1] [ref=f6e20]:
+        - generic [ref=f6e21]:
+          - generic [ref=f6e22]: Track
+          - generic [ref=f6e25]: your
+          - generic [ref=f6e28]: order
+      - paragraph [ref=f6e31]: Enter your order ID and the email you used at checkout.
+    - generic [ref=f6e34]:
+      - group [ref=f6e35]:
+        - paragraph [ref=f6e36]: Find your order
+        - generic [ref=f6e37]:
+          - generic [ref=f6e38]: Order ID*
+          - textbox "Order ID* You’ll find this in your confirmation email." [ref=f6e39]:
+            - /placeholder: ORDER_12345678
+          - generic [ref=f6e40]: You’ll find this in your confirmation email.
+        - generic [ref=f6e41]:
+          - generic [ref=f6e42]: Email address*
+          - textbox "Email address* The email you used at checkout." [ref=f6e43]
+          - generic [ref=f6e44]: The email you used at checkout.
+      - button "Track order" [ref=f6e45] [cursor=pointer]
+  - contentinfo [ref=f6e46]:
+    - generic [ref=f6e47]:
+      - heading "Ready to get featured?" [level=2] [ref=f6e48]:
+        - generic [ref=f6e49]:
+          - generic [ref=f6e50]: Ready
+          - generic [ref=f6e53]: to
+        - generic [ref=f6e56]:
+          - generic [ref=f6e57]: get
+          - strong [ref=f6e61]:
+            - generic [ref=f6e62]: featured?
+      - paragraph [ref=f6e64]: Get in touch with our crypto PR team and get your project up and running. We’ll get back to you within 24 hours.
+      - generic [ref=f6e65]:
+        - link "Get started" [ref=f6e66] [cursor=pointer]:
+          - /url: /submit-press-release
+          - generic [ref=f6e67]:
+            - generic [ref=f6e68]: Get started
+            - generic [aria-hidden] [ref=f6e69]: Get started
+        - link "Book a call" [ref=f6e70] [cursor=pointer]:
+          - /url: https://calendly.com/mediaxagency/30min
+          - generic [ref=f6e71]:
+            - generic [ref=f6e72]: Book a call
+            - generic [aria-hidden] [ref=f6e73]: Book a call
+      - generic [ref=f6e75]:
+        - heading "Get in touch" [level=4] [ref=f6e76]
+        - list [ref=f6e77]:
+          - listitem [ref=f6e78]:
+            - link "Contact us" [ref=f6e79] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=f6e80]:
+            - link "Track your order" [ref=f6e81] [cursor=pointer]:
+              - /url: /orders/track-status
+          - listitem [ref=f6e82]:
+            - link "Book a call" [ref=f6e83] [cursor=pointer]:
+              - /url: https://calendly.com/mediaxagency/30min
+          - listitem [ref=f6e84]:
+            - link "contact@mediax.agency" [ref=f6e85] [cursor=pointer]:
+              - /url: mailto:contact@mediax.agency
+          - listitem [ref=f6e86]:
+            - link "Telegram" [ref=f6e87] [cursor=pointer]:
+              - /url: https://t.me/MediaxPR
+          - listitem [ref=f6e88]:
+            - link "X" [ref=f6e89] [cursor=pointer]:
+              - /url: https://x.com/AgencyMediax
+          - listitem [ref=f6e90]:
+            - link "LinkedIn" [ref=f6e91] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/mediax-agencyy/
+      - generic [ref=f6e92]:
+        - generic [ref=f6e93]: © 2026 MediaX Agency. All rights reserved.
+        - generic [ref=f6e94]:
+          - link "Terms" [ref=f6e95] [cursor=pointer]:
+            - /url: /terms-condition
+          - text: ·
+          - link "Privacy" [ref=f6e96] [cursor=pointer]:
+            - /url: /privacy
+  - alert [ref=f6e97]

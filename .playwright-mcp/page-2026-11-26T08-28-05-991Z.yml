@@ -1,0 +1,214 @@
+- generic [active] [ref=f13e1]:
+  - banner:
+    - generic:
+      - link "MediaX home" [ref=f13e2] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f13e3]: ediaX
+      - button "Menu" [ref=f13e5] [cursor=pointer]:
+        - generic [ref=f13e6]:
+          - generic [ref=f13e7]: Menu
+          - generic [aria-hidden] [ref=f13e8]: Menu
+    - generic [aria-hidden]:
+      - generic:
+        - navigation:
+          - paragraph: Menu
+          - list:
+            - listitem:
+              - link:
+                - /url: /pricing
+                - generic: "01"
+                - generic: Pricing
+            - listitem:
+              - link:
+                - /url: /about
+                - generic: "02"
+                - generic: About
+            - listitem:
+              - link:
+                - /url: /feed
+                - generic: "03"
+                - generic: Feed
+            - listitem:
+              - link:
+                - /url: /blogs
+                - generic: "04"
+                - generic: Blog
+            - listitem:
+              - link:
+                - /url: /faq
+                - generic: "05"
+                - generic: FAQ
+            - listitem:
+              - link:
+                - /url: /orders/track-status
+                - generic: "06"
+                - generic: Track your order
+            - listitem:
+              - link:
+                - /url: /contact
+                - generic: "07"
+                - generic: Contact
+          - link:
+            - /url: /submit-press-release
+            - text: Submit PR
+  - main [ref=f13e12]:
+    - generic [ref=f13e15]:
+      - generic [ref=f13e16]:
+        - generic [ref=f13e17]:
+          - navigation [ref=f13e18]:
+            - link "Home/" [ref=f13e19] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f13e20]: Contact
+          - heading "Let’s get you featured." [level=1] [ref=f13e21]
+        - paragraph [ref=f13e22]: Tell us about your project. We’ll reply within 24 hours.
+      - button "Copy contact@mediax.agency" [ref=f13e24]:
+        - generic [ref=f13e25]: contact@mediax.agency
+        - generic [aria-hidden]: Click to copy
+      - list [ref=f13e27]:
+        - listitem [ref=f13e28]:
+          - link "Telegram @MediaxPR" [ref=f13e29] [cursor=pointer]:
+            - /url: https://t.me/MediaxPR
+            - generic [ref=f13e30]: Telegram
+            - generic [ref=f13e31]:
+              - text: "@MediaxPR"
+              - generic [aria-hidden] [ref=f13e32]: ↗
+        - listitem [ref=f13e33]:
+          - link "Prefer to talk? Book a 30-min call" [ref=f13e34] [cursor=pointer]:
+            - /url: https://calendly.com/mediaxagency/30min
+            - generic [ref=f13e35]: Prefer to talk?
+            - generic [ref=f13e36]:
+              - text: Book a 30-min call
+              - generic [aria-hidden] [ref=f13e37]: ↗
+        - listitem [ref=f13e38]:
+          - generic [ref=f13e39]:
+            - generic [ref=f13e40]: Dubai local time
+            - generic [ref=f13e41]: 12:28 GST
+        - listitem [ref=f13e44]:
+          - generic [ref=f13e45]:
+            - generic [ref=f13e46]: MediaX PR Agency LLP
+            - generic [ref=f13e47]: Sheikh Rashid Tower, Sheikh Zayed Road, Dubai, UAE
+    - generic [ref=f13e50]:
+      - generic [ref=f13e51]:
+        - heading "Or send us a brief" [level=2] [ref=f13e52]:
+          - generic [ref=f13e53]:
+            - generic [ref=f13e54]: Or
+            - generic [ref=f13e57]: send
+            - generic [ref=f13e60]: us
+            - generic [ref=f13e63]: a
+            - strong [ref=f13e67]:
+              - generic [ref=f13e68]: brief
+        - paragraph [ref=f13e70]: A few lines about your project is enough. We’ll come back with the right package and outlets.
+        - list [ref=f13e71]:
+          - listitem [ref=f13e72]:
+            - generic [ref=f13e73]: "01"
+            - generic [ref=f13e74]: We reply
+            - emphasis [ref=f13e75]: Within 24 hours, by email or Telegram.
+          - listitem [ref=f13e76]:
+            - generic [ref=f13e77]: "02"
+            - generic [ref=f13e78]: 30-minute call
+            - emphasis [ref=f13e79]: We scope your news and pick the outlets.
+          - listitem [ref=f13e80]:
+            - generic [ref=f13e81]: "03"
+            - generic [ref=f13e82]: You go live
+            - emphasis [ref=f13e83]: 24–48 hours after you approve the release.
+      - generic [ref=f13e84]:
+        - group [ref=f13e85]:
+          - generic [ref=f13e86]:
+            - generic [ref=f13e87]: Full name*
+            - textbox "Full name*" [ref=f13e88]
+          - generic [ref=f13e89]:
+            - generic [ref=f13e90]: Email address*
+            - textbox "Email address*" [ref=f13e91]
+          - generic [ref=f13e92]:
+            - generic [ref=f13e93]: Telegram ID
+            - textbox "Telegram ID" [ref=f13e94]
+          - generic [ref=f13e95]:
+            - generic [ref=f13e96]: Project*
+            - textbox "Project*" [ref=f13e97]
+          - generic [ref=f13e98]:
+            - generic [ref=f13e99]: How can we help?*
+            - textbox "How can we help?*" [ref=f13e100]
+        - button "Send message" [ref=f13e101] [cursor=pointer]
+    - generic [ref=f13e103]:
+      - heading "Questions, answered" [level=2] [ref=f13e104]:
+        - generic [ref=f13e105]:
+          - generic [ref=f13e106]: Questions,
+          - strong [ref=f13e110]:
+            - generic [ref=f13e111]: answered
+      - generic [ref=f13e113]:
+        - generic [ref=f13e114]:
+          - button "01 What is a crypto press release?" [expanded] [ref=f13e115] [cursor=pointer]:
+            - generic [ref=f13e116]: "01"
+            - generic [ref=f13e117]: What is a crypto press release?
+          - paragraph [ref=f13e121]: A crypto press release is a short news-style article that announces something important about your Web3 or blockchain project. It is published across trusted crypto media sites to increase visibility and credibility.
+        - generic [ref=f13e122]:
+          - button "02 How does MediaX work?" [ref=f13e123] [cursor=pointer]:
+            - generic [ref=f13e124]: "02"
+            - generic [ref=f13e125]: How does MediaX work?
+          - paragraph [ref=f13e127]: Choose a plan, submit your press release or let us write it for you, and we will distribute it through our crypto PR distribution network. After it is live, we will send you a report with all placements and metrics.
+        - generic [ref=f13e128]:
+          - button "03 Where will my press release be published?" [ref=f13e129] [cursor=pointer]:
+            - generic [ref=f13e130]: "03"
+            - generic [ref=f13e131]: Where will my press release be published?
+          - paragraph [ref=f13e133]: Depending on your package, it will appear on outlets such as Cointelegraph, The Block, Decrypt, Bitcoin.com, Business Insider and AP News, plus hundreds of syndicated sites. Each package card lists its outlets, and the full network is on our Publications page.
+        - generic [ref=f13e134]:
+          - button "04 How much does a crypto press release cost?" [ref=f13e135] [cursor=pointer]:
+            - generic [ref=f13e136]: "04"
+            - generic [ref=f13e137]: How much does a crypto press release cost?
+          - paragraph [ref=f13e139]: Pricing depends on the package you choose, and current prices are on our pricing page. Every plan includes guaranteed publications, editorial assistance, SEO optimization and a metric report. Ask us about bulk pricing or a custom quote.
+        - button "Show all 10 questions" [ref=f13e140] [cursor=pointer]
+  - contentinfo [ref=f13e141]:
+    - generic [ref=f13e142]:
+      - heading "Ready to get featured?" [level=2] [ref=f13e143]:
+        - generic [ref=f13e144]:
+          - generic [ref=f13e145]: Ready
+          - generic [ref=f13e148]: to
+        - generic [ref=f13e151]:
+          - generic [ref=f13e152]: get
+          - strong [ref=f13e156]:
+            - generic [ref=f13e157]: featured?
+      - paragraph [ref=f13e159]: Get in touch with our crypto PR team and get your project up and running. We’ll get back to you within 24 hours.
+      - generic [ref=f13e160]:
+        - link "Get started" [ref=f13e161] [cursor=pointer]:
+          - /url: /submit-press-release
+          - generic [ref=f13e162]:
+            - generic [ref=f13e163]: Get started
+            - generic [aria-hidden] [ref=f13e164]: Get started
+        - link "Book a call" [ref=f13e165] [cursor=pointer]:
+          - /url: https://calendly.com/mediaxagency/30min
+          - generic [ref=f13e166]:
+            - generic [ref=f13e167]: Book a call
+            - generic [aria-hidden] [ref=f13e168]: Book a call
+      - generic [ref=f13e170]:
+        - heading "Get in touch" [level=4] [ref=f13e171]
+        - list [ref=f13e172]:
+          - listitem [ref=f13e173]:
+            - link "Contact us" [ref=f13e174] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=f13e175]:
+            - link "Track your order" [ref=f13e176] [cursor=pointer]:
+              - /url: /orders/track-status
+          - listitem [ref=f13e177]:
+            - link "Book a call" [ref=f13e178] [cursor=pointer]:
+              - /url: https://calendly.com/mediaxagency/30min
+          - listitem [ref=f13e179]:
+            - link "contact@mediax.agency" [ref=f13e180] [cursor=pointer]:
+              - /url: mailto:contact@mediax.agency
+          - listitem [ref=f13e181]:
+            - link "Telegram" [ref=f13e182] [cursor=pointer]:
+              - /url: https://t.me/MediaxPR
+          - listitem [ref=f13e183]:
+            - link "X" [ref=f13e184] [cursor=pointer]:
+              - /url: https://x.com/AgencyMediax
+          - listitem [ref=f13e185]:
+            - link "LinkedIn" [ref=f13e186] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/mediax-agencyy/
+      - generic [ref=f13e187]:
+        - generic [ref=f13e188]: © 2026 MediaX Agency. All rights reserved.
+        - generic [ref=f13e189]:
+          - link "Terms" [ref=f13e190] [cursor=pointer]:
+            - /url: /terms-condition
+          - text: ·
+          - link "Privacy" [ref=f13e191] [cursor=pointer]:
+            - /url: /privacy
+  - alert [ref=f13e192]

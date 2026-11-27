@@ -1,0 +1,373 @@
+- generic [active] [ref=f7e1]:
+  - banner:
+    - generic:
+      - link "MediaX home" [ref=f7e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f7e7]: ediaX
+      - button "Menu" [ref=f7e9] [cursor=pointer]:
+        - generic [ref=f7e10]:
+          - generic [ref=f7e11]: Menu
+          - generic [aria-hidden] [ref=f7e12]: Menu
+    - generic [aria-hidden]:
+      - generic:
+        - navigation:
+          - paragraph: Menu
+          - list:
+            - listitem:
+              - link:
+                - /url: /pricing
+                - generic: "01"
+                - generic: Pricing
+            - listitem:
+              - link:
+                - /url: /about
+                - generic: "02"
+                - generic: About
+            - listitem:
+              - link:
+                - /url: /feed
+                - generic: "03"
+                - generic: Feed
+            - listitem:
+              - link:
+                - /url: /blogs
+                - generic: "04"
+                - generic: Blog
+            - listitem:
+              - link:
+                - /url: /faq
+                - generic: "05"
+                - generic: FAQ
+            - listitem:
+              - link:
+                - /url: /orders/track-status
+                - generic: "06"
+                - generic: Track your order
+            - listitem:
+              - link:
+                - /url: /contact
+                - generic: "07"
+                - generic: Contact
+          - link:
+            - /url: /submit-press-release
+            - text: Submit PR
+  - main [ref=f7e16]:
+    - generic [ref=f7e19]:
+      - paragraph [ref=f7e20]: Crypto press release distribution
+      - heading "Get featured in top-tier crypto media." [level=1] [ref=f7e21]
+      - paragraph [ref=f7e22]: Guaranteed press release distribution across leading crypto and mainstream outlets for Web3, DeFi and blockchain projects. Packages from $600, live in 24–48 hours.
+      - generic [ref=f7e23]:
+        - link "Get started" [ref=f7e24] [cursor=pointer]:
+          - /url: /submit-press-release
+        - link "How it works" [ref=f7e25] [cursor=pointer]:
+          - /url: "#how"
+    - generic [ref=f7e26]:
+      - generic [ref=f7e27]:
+        - paragraph [ref=f7e28]: Featured in
+        - heading "Published where crypto reads" [level=2] [ref=f7e29]:
+          - generic [ref=f7e30]:
+            - generic [ref=f7e31]: Published
+            - generic [ref=f7e34]: where
+            - generic [ref=f7e37]: crypto
+            - strong [ref=f7e41]:
+              - generic [ref=f7e42]: reads
+        - paragraph [ref=f7e44]: Crypto-native newsrooms and mainstream finance outlets in one network, with every outlet named before you pay.
+      - generic [ref=f7e45]:
+        - generic [ref=f7e46]:
+          - generic:
+            - list
+        - generic [ref=f7e47]:
+          - generic:
+            - list
+      - link "See all outlets" [ref=f7e50] [cursor=pointer]:
+        - /url: /media-outlets
+    - generic [ref=f7e54]:
+      - generic [ref=f7e55]:
+        - heading "Choose your package" [level=2] [ref=f7e56]:
+          - generic [ref=f7e57]:
+            - generic [ref=f7e58]: Choose
+            - generic [ref=f7e61]: your
+            - generic [ref=f7e64]: package
+        - paragraph [ref=f7e67]: Every package guarantees publication. Tap one to see exactly where you’ll be featured.
+      - paragraph [ref=f7e68]:
+        - text: Pricing is temporarily unavailable. Please
+        - link "contact us" [ref=f7e69] [cursor=pointer]:
+          - /url: /contact
+        - text: for a quote.
+    - generic [ref=f7e71]:
+      - generic [ref=f7e72]:
+        - generic [ref=f7e73]:
+          - paragraph [ref=f7e74]: Services
+          - heading "PR that builds trust" [level=2] [ref=f7e75]:
+            - generic [ref=f7e76]:
+              - generic [ref=f7e77]: PR
+              - generic [ref=f7e80]: that
+              - generic [ref=f7e83]: builds
+              - strong [ref=f7e87]:
+                - generic [ref=f7e88]: trust
+        - paragraph [ref=f7e90]: Expert storytelling, targeted outreach and strong media relationships, so your project earns credibility, investors and coverage where it counts.
+      - list [ref=f7e92]:
+        - listitem [ref=f7e93]:
+          - button "01 Crypto press releases" [expanded] [ref=f7e94] [cursor=pointer]:
+            - generic [ref=f7e95]: "01"
+            - generic [ref=f7e96]: Crypto press releases
+            - generic [aria-hidden] [ref=f7e97]: →
+          - generic [ref=f7e99]:
+            - paragraph [ref=f7e100]: We write, polish and distribute your announcement across top-tier crypto and mainstream media — token launches, funding rounds, listings and rebrands.
+            - link "Learn more" [ref=f7e101] [cursor=pointer]:
+              - /url: /crypto-press-release
+              - text: Learn more
+              - generic [aria-hidden] [ref=f7e102]: →
+        - listitem [ref=f7e103]:
+          - button "02 Media relations" [ref=f7e104] [cursor=pointer]:
+            - generic [ref=f7e105]: "02"
+            - generic [ref=f7e106]: Media relations
+            - generic [aria-hidden] [ref=f7e107]: →
+          - generic:
+            - generic:
+              - paragraph [ref=f7e108]: Direct relationships with editors at outlets like Cointelegraph, Decrypt and The Block, so your story lands where your audience already reads.
+              - link "Learn more" [ref=f7e109] [cursor=pointer]:
+                - /url: /publications
+                - text: Learn more
+                - generic [aria-hidden] [ref=f7e110]: →
+        - listitem [ref=f7e111]:
+          - button "03 Branding & communications" [ref=f7e112] [cursor=pointer]:
+            - generic [ref=f7e113]: "03"
+            - generic [ref=f7e114]: Branding & communications
+            - generic [aria-hidden] [ref=f7e115]: →
+          - generic:
+            - generic:
+              - paragraph [ref=f7e116]: From pitch decks to announcements, we help you build a consistent, credible brand voice investors and users trust.
+              - link "Learn more" [ref=f7e117] [cursor=pointer]:
+                - /url: /contact
+                - text: Learn more
+                - generic [aria-hidden] [ref=f7e118]: →
+        - listitem [ref=f7e119]:
+          - button "04 Organic coverage" [ref=f7e120] [cursor=pointer]:
+            - generic [ref=f7e121]: "04"
+            - generic [ref=f7e122]: Organic coverage
+            - generic [aria-hidden] [ref=f7e123]: →
+          - generic:
+            - generic:
+              - paragraph [ref=f7e124]: Earned media placements that build credibility, investor trust and long-term search presence — without paid promotion.
+              - link "Learn more" [ref=f7e125] [cursor=pointer]:
+                - /url: /best-crypto-pr-agency
+                - text: Learn more
+                - generic [aria-hidden] [ref=f7e126]: →
+        - listitem [ref=f7e127]:
+          - button "05 Influencer marketing" [ref=f7e128] [cursor=pointer]:
+            - generic [ref=f7e129]: "05"
+            - generic [ref=f7e130]: Influencer marketing
+            - generic [aria-hidden] [ref=f7e131]: →
+          - generic:
+            - generic:
+              - paragraph [ref=f7e132]: Vetted KOLs on X, YouTube and Telegram who move real crypto audiences, with briefing and reporting handled for you.
+              - link "Learn more" [ref=f7e133] [cursor=pointer]:
+                - /url: /mk/crypto-influencer-marketing
+                - text: Learn more
+                - generic [aria-hidden] [ref=f7e134]: →
+        - listitem [ref=f7e135]:
+          - button "06 Link building & SEO" [ref=f7e136] [cursor=pointer]:
+            - generic [ref=f7e137]: "06"
+            - generic [ref=f7e138]: Link building & SEO
+            - generic [aria-hidden] [ref=f7e139]: →
+          - generic:
+            - generic:
+              - paragraph [ref=f7e140]: Editorial backlinks from reputable crypto and finance sites that keep your project ranking long after launch day.
+              - link "Learn more" [ref=f7e141] [cursor=pointer]:
+                - /url: /mk/crypto-link-building
+                - text: Learn more
+                - generic [aria-hidden] [ref=f7e142]: →
+    - generic [ref=f7e215]:
+      - paragraph [ref=f7e216]: Process
+      - heading "How it works" [level=2] [ref=f7e217]:
+        - generic [ref=f7e218]:
+          - generic [ref=f7e219]: How
+          - generic [ref=f7e222]: it
+          - generic [ref=f7e225]: works
+      - generic [ref=f7e228]:
+        - generic [ref=f7e229]:
+          - generic [ref=f7e230]: "01"
+          - heading "Choose Your Package" [level=3] [ref=f7e231]
+          - paragraph [ref=f7e232]: Select a plan that aligns with your budget and goals, or customize your distribution by picking individual publishers.
+        - generic [ref=f7e233]:
+          - generic [ref=f7e234]: "02"
+          - heading "Submit Your Press Release" [level=3] [ref=f7e235]
+          - paragraph [ref=f7e236]: Share your story, and we’ll ensure it reaches the right audience with maximum visibility.
+        - generic [ref=f7e237]:
+          - generic [ref=f7e238]: "03"
+          - heading "Get Published Fast" [level=3] [ref=f7e239]
+          - paragraph [ref=f7e240]: Your release goes out to top Web3 media outlets within 24 to 48 hours of your approval, expanding your reach.
+        - generic [ref=f7e241]:
+          - generic [ref=f7e242]: "04"
+          - heading "Track & Measure Success" [level=3] [ref=f7e243]
+          - paragraph [ref=f7e244]: Measure your press release performance with our metric reports, giving you clear insights into your campaign’s impact.
+    - generic [ref=f7e247]:
+      - generic [ref=f7e248]:
+        - generic [ref=f7e249]:
+          - paragraph [ref=f7e250]: Why MediaX
+          - heading "Coverage you can count on" [level=2] [ref=f7e251]:
+            - generic [ref=f7e252]:
+              - generic [ref=f7e253]: Coverage
+              - generic [ref=f7e256]: you
+              - generic [ref=f7e259]: can
+              - strong [ref=f7e263]:
+                - generic [ref=f7e264]: count
+              - strong [ref=f7e267]:
+                - generic [ref=f7e268]: "on"
+        - generic [ref=f7e270]:
+          - paragraph [ref=f7e271]: Launches don’t wait, and neither do we. Guaranteed placements, named outlets and a report after every release.
+          - link "Get started" [ref=f7e273] [cursor=pointer]:
+            - /url: /submit-press-release
+            - text: Get started
+            - generic [aria-hidden] [ref=f7e274]: →
+      - generic [ref=f7e275]:
+        - generic [ref=f7e276]:
+          - term [ref=f7e277]:
+            - generic [ref=f7e278]: 0+
+          - definition [ref=f7e279]: Crypto and Web3 projects served
+        - generic [ref=f7e280]:
+          - term [ref=f7e281]:
+            - generic [ref=f7e282]: 0+
+          - definition [ref=f7e283]: Guaranteed publications in every package
+        - generic [ref=f7e284]:
+          - term [ref=f7e285]: "0"
+          - definition [ref=f7e286]: Premium crypto and finance outlets
+        - generic [ref=f7e287]:
+          - term [ref=f7e288]:
+            - generic [ref=f7e289]: <0h
+          - definition [ref=f7e290]: From approval to live coverage
+      - generic [ref=f7e291]:
+        - generic [ref=f7e292]:
+          - generic [ref=f7e293]: "01"
+          - heading "Guaranteed, in writing" [level=3] [ref=f7e294]
+          - paragraph [ref=f7e295]: Every package guarantees a minimum number of live publications. If it’s on your package, it gets published.
+        - generic [ref=f7e296]:
+          - generic [ref=f7e297]: "02"
+          - heading "Crypto-native editors" [level=3] [ref=f7e298]
+          - paragraph [ref=f7e299]: Our team knows tokenomics, audits and listings, so your release reads like news — not an ad.
+        - generic [ref=f7e300]:
+          - generic [ref=f7e301]: "03"
+          - heading "Transparent pricing" [level=3] [ref=f7e302]
+          - paragraph [ref=f7e303]: Public packages from $600, with every outlet named before you pay. No retainers, no surprises.
+        - generic [ref=f7e304]:
+          - generic [ref=f7e305]: "04"
+          - heading "Proof after every campaign" [level=3] [ref=f7e306]
+          - paragraph [ref=f7e307]: A metric report with live URLs, reach and audience data you can share with your team and investors.
+    - generic [ref=f7e309]:
+      - paragraph [ref=f7e310]: Clients
+      - heading "0+ crypto and Web3 projects trust MediaX" [level=2] [ref=f7e311]:
+        - generic [ref=f7e312]: 0+
+        - text: crypto and Web3 projects trust MediaX
+      - generic [ref=f7e314]:
+        - generic [ref=f7e316]:
+          - figure "Eric — Chief Marketing Officer, UXLINK" [ref=f7e317]:
+            - blockquote [ref=f7e318]: “Partnering with MediaX significantly elevated our brand visibility across both crypto-native and mainstream media outlets. Their team demonstrated exceptional strategic insight, securing high-impact placements that aligned perfectly with our campaign goals. The quality of service and value for cost is truly unmatched in the industry.”
+          - figure [aria-hidden] [ref=f7e320]:
+            - blockquote [ref=f7e321]: “MediaX has set a new standard for PR execution in the Web3 space. Their deep industry expertise, proactive communication, and ability to deliver top-tier coverage contributed directly to a measurable increase in investor engagement and brand credibility. They are, without question, one of the best PR agencies in the market today.”
+            - generic [ref=f7e322]: Igor — Founder, Rivalz Network
+          - figure [aria-hidden] [ref=f7e323]:
+            - blockquote [ref=f7e324]: “From strategic messaging to premium media placements on platforms like Yahoo Finance and Cointelegraph, MediaX executed flawlessly. Their tailored approach, rapid turnaround, and competitive pricing make them an invaluable partner for any blockchain project seeking meaningful exposure.”
+            - generic [ref=f7e325]: Camila Cabello — Marketing Manager, XT Exchange & XT Labs
+          - figure [aria-hidden] [ref=f7e326]:
+            - blockquote [ref=f7e327]: “Our experience with MediaX exceeded expectations at every level. Their ability to position our brand across respected crypto and mainstream channels brought immediate traction and long-term value. Their professionalism, efficiency, and commitment to excellence truly set them apart.”
+            - generic [ref=f7e328]: Serena — Marketing Manager, BTSE Exchange
+          - figure [aria-hidden] [ref=f7e329]:
+            - blockquote [ref=f7e330]: “MediaX delivers a rare combination of strategic expertise, deep media relationships, and exceptional service. They helped us establish a strong market presence in a highly competitive space, and their pricing remains the most competitive among top-tier agencies. Highly recommended for any project serious about growth.”
+            - generic [ref=f7e331]: Karen — Head of Marketing, CoinEX Exchange
+          - figure [aria-hidden] [ref=f7e332]:
+            - blockquote [ref=f7e333]: “Partnering with MediaX significantly elevated our brand visibility across both crypto-native and mainstream media outlets. Their team demonstrated exceptional strategic insight, securing high-impact placements that aligned perfectly with our campaign goals. The quality of service and value for cost is truly unmatched in the industry.”
+            - generic [ref=f7e334]: Eric — Chief Marketing Officer, UXLINK
+        - generic [ref=f7e335]:
+          - button "Previous testimonial" [ref=f7e336] [cursor=pointer]: ←
+          - generic [ref=f7e337]: 01 / 05
+          - button "Next testimonial" [ref=f7e338] [cursor=pointer]: →
+    - generic [ref=f7e414]:
+      - paragraph [ref=f7e415]: FAQ
+      - generic [ref=f7e416]:
+        - heading "Questions before you buy?" [level=2] [ref=f7e417]:
+          - generic [ref=f7e418]:
+            - generic [ref=f7e419]: Questions
+            - generic [ref=f7e422]: before
+            - generic [ref=f7e425]: you
+            - generic [ref=f7e428]: buy?
+        - paragraph [ref=f7e431]: Book a 30-minute call and we’ll help you choose.
+        - link "Book a call" [ref=f7e433] [cursor=pointer]:
+          - /url: https://calendly.com/mediaxagency/30min
+      - generic [ref=f7e437]:
+        - generic [ref=f7e438]:
+          - button "01 What is a crypto press release?" [expanded] [ref=f7e439] [cursor=pointer]:
+            - generic [ref=f7e440]: "01"
+            - generic [ref=f7e441]: What is a crypto press release?
+          - paragraph [ref=f7e445]: A crypto press release is a short news-style article that announces something important about your Web3 or blockchain project. It is published across trusted crypto media sites to increase visibility and credibility.
+        - generic [ref=f7e446]:
+          - button "02 How does MediaX work?" [ref=f7e447] [cursor=pointer]:
+            - generic [ref=f7e448]: "02"
+            - generic [ref=f7e449]: How does MediaX work?
+          - paragraph [ref=f7e451]: Choose a plan, submit your press release or let us write it for you, and we will distribute it through our crypto PR distribution network. After it is live, we will send you a report with all placements and metrics.
+        - generic [ref=f7e452]:
+          - button "03 Where will my press release be published?" [ref=f7e453] [cursor=pointer]:
+            - generic [ref=f7e454]: "03"
+            - generic [ref=f7e455]: Where will my press release be published?
+          - paragraph [ref=f7e457]: Depending on your package, it will appear on outlets such as Cointelegraph, The Block, Decrypt, Bitcoin.com, Business Insider and AP News, plus hundreds of syndicated sites. Each package card lists its outlets, and the full network is on our Publications page.
+        - generic [ref=f7e458]:
+          - button "04 How much does a crypto press release cost?" [ref=f7e459] [cursor=pointer]:
+            - generic [ref=f7e460]: "04"
+            - generic [ref=f7e461]: How much does a crypto press release cost?
+          - paragraph [ref=f7e463]: Pricing depends on the package you choose, and current prices are on our pricing page. Every plan includes guaranteed publications, editorial assistance, SEO optimization and a metric report. Ask us about bulk pricing or a custom quote.
+        - button "Show all 10 questions" [ref=f7e464] [cursor=pointer]
+  - contentinfo [ref=f7e465]:
+    - generic [ref=f7e466]:
+      - heading "Ready to get featured?" [level=2] [ref=f7e467]:
+        - generic [ref=f7e468]:
+          - generic [ref=f7e469]: Ready
+          - generic [ref=f7e472]: to
+        - generic [ref=f7e475]:
+          - generic [ref=f7e476]: get
+          - strong [ref=f7e480]:
+            - generic [ref=f7e481]: featured?
+      - paragraph [ref=f7e483]: Get in touch with our crypto PR team and get your project up and running. We’ll get back to you within 24 hours.
+      - generic [ref=f7e484]:
+        - link "Get started" [ref=f7e485] [cursor=pointer]:
+          - /url: /submit-press-release
+          - generic [ref=f7e486]:
+            - generic [ref=f7e487]: Get started
+            - generic [aria-hidden] [ref=f7e488]: Get started
+        - link "Book a call" [ref=f7e489] [cursor=pointer]:
+          - /url: https://calendly.com/mediaxagency/30min
+          - generic [ref=f7e490]:
+            - generic [ref=f7e491]: Book a call
+            - generic [aria-hidden] [ref=f7e492]: Book a call
+      - generic [ref=f7e494]:
+        - heading "Get in touch" [level=4] [ref=f7e495]
+        - list [ref=f7e496]:
+          - listitem [ref=f7e497]:
+            - link "Contact us" [ref=f7e498] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=f7e499]:
+            - link "Track your order" [ref=f7e500] [cursor=pointer]:
+              - /url: /orders/track-status
+          - listitem [ref=f7e501]:
+            - link "Book a call" [ref=f7e502] [cursor=pointer]:
+              - /url: https://calendly.com/mediaxagency/30min
+          - listitem [ref=f7e503]:
+            - link "contact@mediax.agency" [ref=f7e504] [cursor=pointer]:
+              - /url: mailto:contact@mediax.agency
+          - listitem [ref=f7e505]:
+            - link "Telegram" [ref=f7e506] [cursor=pointer]:
+              - /url: https://t.me/MediaxPR
+          - listitem [ref=f7e507]:
+            - link "X" [ref=f7e508] [cursor=pointer]:
+              - /url: https://x.com/AgencyMediax
+          - listitem [ref=f7e509]:
+            - link "LinkedIn" [ref=f7e510] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/mediax-agencyy/
+      - generic [ref=f7e511]:
+        - generic [ref=f7e512]: © 2026 MediaX Agency. All rights reserved.
+        - generic [ref=f7e513]:
+          - link "Terms" [ref=f7e514] [cursor=pointer]:
+            - /url: /terms-condition
+          - text: ·
+          - link "Privacy" [ref=f7e515] [cursor=pointer]:
+            - /url: /privacy
+  - alert [ref=f7e516]

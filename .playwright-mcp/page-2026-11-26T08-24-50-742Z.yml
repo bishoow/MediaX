@@ -1,0 +1,531 @@
+- generic [active] [ref=f4e1]:
+  - banner:
+    - generic:
+      - link "MediaX home" [ref=f4e2] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f4e3]: ediaX
+      - button "Menu" [ref=f4e5] [cursor=pointer]:
+        - generic [ref=f4e6]:
+          - generic [ref=f4e7]: Menu
+          - generic [aria-hidden] [ref=f4e8]: Menu
+    - generic [aria-hidden]:
+      - generic:
+        - navigation:
+          - paragraph: Menu
+          - list:
+            - listitem:
+              - link:
+                - /url: /pricing
+                - generic: "01"
+                - generic: Pricing
+            - listitem:
+              - link:
+                - /url: /about
+                - generic: "02"
+                - generic: About
+            - listitem:
+              - link:
+                - /url: /feed
+                - generic: "03"
+                - generic: Feed
+            - listitem:
+              - link:
+                - /url: /blogs
+                - generic: "04"
+                - generic: Blog
+            - listitem:
+              - link:
+                - /url: /faq
+                - generic: "05"
+                - generic: FAQ
+            - listitem:
+              - link:
+                - /url: /orders/track-status
+                - generic: "06"
+                - generic: Track your order
+            - listitem:
+              - link:
+                - /url: /contact
+                - generic: "07"
+                - generic: Contact
+          - link:
+            - /url: /submit-press-release
+            - text: Submit PR
+  - main [ref=f4e12]:
+    - generic [ref=f4e15]:
+      - generic [ref=f4e16]:
+        - navigation [ref=f4e17]:
+          - link "Home/" [ref=f4e18] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f4e19]: Pricing
+        - heading "Simple pricing , guaranteed placements" [level=1] [ref=f4e20]:
+          - generic [ref=f4e21]:
+            - generic [ref=f4e22]: Simple
+            - strong [ref=f4e26]:
+              - generic [ref=f4e27]: pricing
+            - generic [ref=f4e29]: ","
+            - generic [ref=f4e32]: guaranteed
+            - generic [ref=f4e35]: placements
+        - paragraph [ref=f4e38]: Five packages from $600. Every plan includes guaranteed publications, editorial assistance, SEO optimization and a metric report, live within 24–48 hours.
+      - list [ref=f4e39]:
+        - listitem [ref=f4e40]:
+          - link "Lite $600 500+ publications" [ref=f4e41] [cursor=pointer]:
+            - /url: /submit-press-release?package=lite
+            - generic [ref=f4e43]: Lite
+            - emphasis [ref=f4e44]: $600
+            - generic [ref=f4e45]: 500+ publications
+        - listitem [ref=f4e46]:
+          - link "Growth $1,500 500+ publications" [ref=f4e47] [cursor=pointer]:
+            - /url: /submit-press-release?package=growth
+            - generic [ref=f4e49]: Growth
+            - emphasis [ref=f4e50]: $1,500
+            - generic [ref=f4e51]: 500+ publications
+        - listitem [ref=f4e52]:
+          - link "Pro $3,500 550+ publications" [ref=f4e53] [cursor=pointer]:
+            - /url: /submit-press-release?package=pro
+            - generic [ref=f4e55]: Pro
+            - emphasis [ref=f4e56]: $3,500
+            - generic [ref=f4e57]: 550+ publications
+        - listitem [ref=f4e58]:
+          - link "Premium Tier-1 $7,500 550+ publications" [ref=f4e59] [cursor=pointer]:
+            - /url: /submit-press-release?package=premium-tier-1
+            - generic [ref=f4e61]: Premium Tier-1
+            - emphasis [ref=f4e62]: $7,500
+            - generic [ref=f4e63]: 550+ publications
+        - listitem [ref=f4e64]:
+          - link "Ultimate $14,500 600+ publications" [ref=f4e65] [cursor=pointer]:
+            - /url: /submit-press-release?package=ultimate
+            - generic [ref=f4e67]: Ultimate
+            - emphasis [ref=f4e68]: $14,500
+            - generic [ref=f4e69]: 600+ publications
+      - generic [ref=f4e70]:
+        - link "Submit your release" [ref=f4e71] [cursor=pointer]:
+          - /url: /submit-press-release
+        - link "Custom quote" [ref=f4e72] [cursor=pointer]:
+          - /url: /contact
+    - generic [ref=f4e76]:
+      - list [ref=f4e77]:
+        - listitem [ref=f4e78]:
+          - generic [ref=f4e82]:
+            - generic [ref=f4e83]: Guaranteed placement
+            - generic [ref=f4e84]: On every outlet in your package.
+        - listitem [ref=f4e85]:
+          - generic [ref=f4e89]:
+            - generic [ref=f4e90]: Editorial assistance
+            - generic [ref=f4e91]: Our editors polish your release.
+        - listitem [ref=f4e92]:
+          - generic [ref=f4e97]:
+            - generic [ref=f4e98]: Live in 24–48 hours
+            - generic [ref=f4e99]: From approval to publication.
+        - listitem [ref=f4e100]:
+          - generic [ref=f4e104]:
+            - generic [ref=f4e105]: Metric reports
+            - generic [ref=f4e106]: Live links, reach and audience.
+      - generic [ref=f4e107]:
+        - article [ref=f4e108]:
+          - generic [ref=f4e109]:
+            - generic [ref=f4e110]:
+              - heading "Lite." [level=3] [ref=f4e111]
+              - generic [ref=f4e112]: ✦ Most Selling
+            - paragraph [ref=f4e113]: Best for first announcements that need mainstream credibility.
+            - paragraph [ref=f4e114]:
+              - superscript [ref=f4e115]: $
+              - text: "600"
+            - paragraph [ref=f4e116]: One-off payment per release
+            - generic [ref=f4e118]:
+              - generic [ref=f4e119]:
+                - term [ref=f4e120]: 500+
+                - definition [ref=f4e121]: guaranteed publications
+              - generic [ref=f4e122]:
+                - term [ref=f4e123]: "11"
+                - definition [ref=f4e124]: outlets
+              - generic [ref=f4e126]:
+                - term [ref=f4e127]: 14.3M
+                - definition [ref=f4e128]: est. reach
+              - generic [ref=f4e130]:
+                - term [ref=f4e131]: 24–48h
+                - definition [ref=f4e132]: to go live
+            - link "Choose Lite" [ref=f4e133] [cursor=pointer]:
+              - /url: /submit-press-release?package=lite
+              - text: Choose Lite
+              - generic [aria-hidden] [ref=f4e134]: →
+          - generic [ref=f4e135]:
+            - paragraph [ref=f4e136]:
+              - generic [ref=f4e137]: Where you’ll be published
+              - emphasis [ref=f4e138]: 11 named outlets
+            - list [ref=f4e139]:
+              - listitem [ref=f4e140]:
+                - generic [ref=f4e142]: Business Insider
+                - generic [ref=f4e143]: Finance
+              - listitem [ref=f4e144]:
+                - generic [ref=f4e146]: AP News
+                - generic [ref=f4e147]: Finance
+              - listitem [ref=f4e148]:
+                - generic [ref=f4e150]: Benzinga
+                - generic [ref=f4e151]: Finance
+            - button "View all 11 outlets" [ref=f4e152] [cursor=pointer]:
+              - text: View all 11 outlets
+              - generic [aria-hidden] [ref=f4e153]: →
+        - article [ref=f4e154]:
+          - generic [ref=f4e155]:
+            - heading "Growth." [level=3] [ref=f4e157]
+            - paragraph [ref=f4e158]: Best for project updates, partnerships and early launches.
+            - paragraph [ref=f4e159]:
+              - superscript [ref=f4e160]: $
+              - text: 1,500
+            - paragraph [ref=f4e161]: One-off payment per release
+            - generic [ref=f4e163]:
+              - generic [ref=f4e164]:
+                - term [ref=f4e165]: 500+
+                - definition [ref=f4e166]: guaranteed publications
+              - generic [ref=f4e167]:
+                - term [ref=f4e168]: "18"
+                - definition [ref=f4e169]: outlets
+              - generic [ref=f4e171]:
+                - term [ref=f4e172]: 17.2M
+                - definition [ref=f4e173]: est. reach
+              - generic [ref=f4e175]:
+                - term [ref=f4e176]: 24–48h
+                - definition [ref=f4e177]: to go live
+            - link "Choose Growth" [ref=f4e178] [cursor=pointer]:
+              - /url: /submit-press-release?package=growth
+              - text: Choose Growth
+              - generic [aria-hidden] [ref=f4e179]: →
+          - generic [ref=f4e180]:
+            - paragraph [ref=f4e181]:
+              - generic [ref=f4e182]: Where you’ll be published
+              - emphasis [ref=f4e183]: 18 named outlets
+            - list [ref=f4e184]:
+              - listitem [ref=f4e185]:
+                - generic [ref=f4e187]: Investing.com
+                - generic [ref=f4e188]: Finance
+              - listitem [ref=f4e189]:
+                - generic [ref=f4e191]: Hackernoon
+                - generic [ref=f4e192]: Crypto
+            - button "View all 18 outlets" [ref=f4e193] [cursor=pointer]:
+              - text: View all 18 outlets
+              - generic [aria-hidden] [ref=f4e194]: →
+        - article [ref=f4e195]:
+          - generic [ref=f4e196]:
+            - generic [ref=f4e197]:
+              - heading "Pro." [level=3] [ref=f4e198]
+              - generic [ref=f4e199]: ✦ Popular
+            - paragraph [ref=f4e200]: Best for token launches, exchange listings and funding news.
+            - paragraph [ref=f4e201]:
+              - superscript [ref=f4e202]: $
+              - text: 3,500
+            - paragraph [ref=f4e203]: One-off payment per release
+            - generic [ref=f4e205]:
+              - generic [ref=f4e206]:
+                - term [ref=f4e207]: 550+
+                - definition [ref=f4e208]: guaranteed publications
+              - generic [ref=f4e209]:
+                - term [ref=f4e210]: "27"
+                - definition [ref=f4e211]: outlets
+              - generic [ref=f4e213]:
+                - term [ref=f4e214]: 17.3M
+                - definition [ref=f4e215]: est. reach
+              - generic [ref=f4e217]:
+                - term [ref=f4e218]: 24–48h
+                - definition [ref=f4e219]: to go live
+            - link "Choose Pro" [ref=f4e220] [cursor=pointer]:
+              - /url: /submit-press-release?package=pro
+              - text: Choose Pro
+              - generic [aria-hidden] [ref=f4e221]: →
+          - generic [ref=f4e222]:
+            - paragraph [ref=f4e223]:
+              - generic [ref=f4e224]: Where you’ll be published
+              - emphasis [ref=f4e225]: 27 named outlets
+            - list [ref=f4e226]:
+              - listitem [ref=f4e227]:
+                - generic [ref=f4e229]: BeInCrypto
+                - generic [ref=f4e230]: Crypto
+              - listitem [ref=f4e231]:
+                - generic [ref=f4e233]: U.Today
+                - generic [ref=f4e234]: Crypto
+              - listitem [ref=f4e235]:
+                - generic [ref=f4e237]: The Defiant
+                - generic [ref=f4e238]: Crypto
+            - button "View all 27 outlets" [ref=f4e239] [cursor=pointer]:
+              - text: View all 27 outlets
+              - generic [aria-hidden] [ref=f4e240]: →
+        - article [ref=f4e241]:
+          - generic [ref=f4e242]:
+            - generic [ref=f4e243]:
+              - heading "Premium Tier‑1." [level=3] [ref=f4e244]
+              - generic [ref=f4e245]: ✦ Recommended
+            - paragraph [ref=f4e246]: Best for major launches that need top-tier crypto coverage.
+            - paragraph [ref=f4e247]:
+              - superscript [ref=f4e248]: $
+              - text: 7,500
+            - paragraph [ref=f4e249]: One-off payment per release
+            - generic [ref=f4e251]:
+              - generic [ref=f4e252]:
+                - term [ref=f4e253]: 550+
+                - definition [ref=f4e254]: guaranteed publications
+              - generic [ref=f4e255]:
+                - term [ref=f4e256]: "19"
+                - definition [ref=f4e257]: outlets
+              - generic [ref=f4e259]:
+                - term [ref=f4e260]: 14.3M
+                - definition [ref=f4e261]: est. reach
+              - generic [ref=f4e263]:
+                - term [ref=f4e264]: 24–48h
+                - definition [ref=f4e265]: to go live
+            - link "Choose Premium Tier-1" [ref=f4e266] [cursor=pointer]:
+              - /url: /submit-press-release?package=premium-tier-1
+              - text: Choose Premium Tier-1
+              - generic [aria-hidden] [ref=f4e267]: →
+          - generic [ref=f4e268]:
+            - paragraph [ref=f4e269]:
+              - generic [ref=f4e270]: Where you’ll be published
+              - emphasis [ref=f4e271]: 19 named outlets
+            - list [ref=f4e272]:
+              - listitem [ref=f4e273]:
+                - generic [ref=f4e275]: Cointelegraph
+                - generic [ref=f4e276]: Crypto
+              - listitem [ref=f4e277]:
+                - generic [ref=f4e279]: The Block
+                - generic [ref=f4e280]: Crypto
+            - button "View all 19 outlets" [ref=f4e281] [cursor=pointer]:
+              - text: View all 19 outlets
+              - generic [aria-hidden] [ref=f4e282]: →
+        - article [ref=f4e283]:
+          - generic [ref=f4e284]:
+            - generic [ref=f4e285]:
+              - heading "Ultimate." [level=3] [ref=f4e286]
+              - generic [ref=f4e287]: ✦ Top
+            - paragraph [ref=f4e288]: Best for flagship announcements that need maximum reach.
+            - paragraph [ref=f4e289]:
+              - superscript [ref=f4e290]: $
+              - text: 14,500
+            - paragraph [ref=f4e291]: One-off payment per release
+            - generic [ref=f4e293]:
+              - generic [ref=f4e294]:
+                - term [ref=f4e295]: 600+
+                - definition [ref=f4e296]: guaranteed publications
+              - generic [ref=f4e297]:
+                - term [ref=f4e298]: "21"
+                - definition [ref=f4e299]: outlets
+              - generic [ref=f4e301]:
+                - term [ref=f4e302]: 14.6M
+                - definition [ref=f4e303]: est. reach
+              - generic [ref=f4e305]:
+                - term [ref=f4e306]: 24–48h
+                - definition [ref=f4e307]: to go live
+            - link "Choose Ultimate" [ref=f4e308] [cursor=pointer]:
+              - /url: /submit-press-release?package=ultimate
+              - text: Choose Ultimate
+              - generic [aria-hidden] [ref=f4e309]: →
+          - generic [ref=f4e310]:
+            - paragraph [ref=f4e311]:
+              - generic [ref=f4e312]: Where you’ll be published
+              - emphasis [ref=f4e313]: 21 named outlets
+            - list [ref=f4e314]:
+              - listitem [ref=f4e315]:
+                - generic [ref=f4e317]: Cointelegraph
+                - generic [ref=f4e318]: Crypto
+              - listitem [ref=f4e319]:
+                - generic [aria-hidden] [ref=f4e320]: C
+                - generic [ref=f4e321]: CoinDesk
+                - generic [ref=f4e322]: Crypto
+              - listitem [ref=f4e323]:
+                - generic [ref=f4e325]: The Block
+                - generic [ref=f4e326]: Crypto
+              - listitem [ref=f4e327]:
+                - generic [ref=f4e329]: BeInCrypto
+                - generic [ref=f4e330]: Crypto
+            - button "View all 21 outlets" [ref=f4e331] [cursor=pointer]:
+              - text: View all 21 outlets
+              - generic [aria-hidden] [ref=f4e332]: →
+      - link "Compare every package" [ref=f4e334] [cursor=pointer]:
+        - /url: /pricing#compare
+    - generic [ref=f4e336]:
+      - heading "Compare every package" [level=2] [ref=f4e337]:
+        - generic [ref=f4e338]:
+          - generic [ref=f4e339]: Compare
+          - strong [ref=f4e343]:
+            - generic [ref=f4e344]: every
+          - strong [ref=f4e347]:
+            - generic [ref=f4e348]: package
+      - table [ref=f4e351]:
+        - rowgroup [ref=f4e352]:
+          - row [ref=f4e353]:
+            - columnheader [ref=f4e354]
+            - columnheader "Lite" [ref=f4e355]
+            - columnheader "Growth" [ref=f4e356]
+            - columnheader "Pro" [ref=f4e357]
+            - columnheader "Premium Tier-1" [ref=f4e358]
+            - columnheader "Ultimate" [ref=f4e359]
+        - rowgroup [ref=f4e360]:
+          - row [ref=f4e361]:
+            - rowheader "Price" [ref=f4e362]
+            - cell "$600" [ref=f4e363]
+            - cell "$1,500" [ref=f4e364]
+            - cell "$3,500" [ref=f4e365]
+            - cell "$7,500" [ref=f4e366]
+            - cell "$14,500" [ref=f4e367]
+          - row [ref=f4e368]:
+            - rowheader "Guaranteed publications" [ref=f4e369]
+            - cell "500+" [ref=f4e370]
+            - cell "500+" [ref=f4e371]
+            - cell "550+" [ref=f4e372]
+            - cell "550+" [ref=f4e373]
+            - cell "600+" [ref=f4e374]
+          - row [ref=f4e375]:
+            - rowheader "Outlets" [ref=f4e376]
+            - cell "11" [ref=f4e377]
+            - cell "18" [ref=f4e378]
+            - cell "27" [ref=f4e379]
+            - cell "19" [ref=f4e380]
+            - cell "21" [ref=f4e381]
+          - row [ref=f4e382]:
+            - rowheader "Est. reach" [ref=f4e383]
+            - cell "14.3M" [ref=f4e384]
+            - cell "17.2M" [ref=f4e385]
+            - cell "17.3M" [ref=f4e386]
+            - cell "14.3M" [ref=f4e387]
+            - cell "14.6M" [ref=f4e388]
+          - row [ref=f4e389]:
+            - rowheader "Headline outlets" [ref=f4e390]
+            - cell "Business Insider, AP News" [ref=f4e391]
+            - cell "Investing.com, Hackernoon" [ref=f4e392]
+            - cell "BeInCrypto, U.Today" [ref=f4e393]
+            - cell "Cointelegraph, The Block" [ref=f4e394]
+            - cell "Cointelegraph, CoinDesk" [ref=f4e395]
+          - row [ref=f4e396]:
+            - rowheader "Time to go live" [ref=f4e397]
+            - cell "24–48 hours" [ref=f4e398]
+            - cell "24–48 hours" [ref=f4e399]
+            - cell "24–48 hours" [ref=f4e400]
+            - cell "24–48 hours" [ref=f4e401]
+            - cell "24–48 hours" [ref=f4e402]
+          - row [ref=f4e403]:
+            - rowheader "Editorial assistance" [ref=f4e404]
+            - cell "✓" [ref=f4e405]
+            - cell "✓" [ref=f4e406]
+            - cell "✓" [ref=f4e407]
+            - cell "✓" [ref=f4e408]
+            - cell "✓" [ref=f4e409]
+          - row [ref=f4e410]:
+            - rowheader "SEO optimization" [ref=f4e411]
+            - cell "✓" [ref=f4e412]
+            - cell "✓" [ref=f4e413]
+            - cell "✓" [ref=f4e414]
+            - cell "✓" [ref=f4e415]
+            - cell "✓" [ref=f4e416]
+          - row [ref=f4e417]:
+            - rowheader "Images" [ref=f4e418]
+            - cell "1" [ref=f4e419]
+            - cell "1" [ref=f4e420]
+            - cell "1" [ref=f4e421]
+            - cell "1" [ref=f4e422]
+            - cell "3" [ref=f4e423]
+          - row [ref=f4e424]:
+            - rowheader "Metric report" [ref=f4e425]
+            - cell "✓" [ref=f4e426]
+            - cell "✓" [ref=f4e427]
+            - cell "✓" [ref=f4e428]
+            - cell "✓" [ref=f4e429]
+            - cell "✓" [ref=f4e430]
+        - rowgroup [ref=f4e431]:
+          - row [ref=f4e432]:
+            - rowheader [ref=f4e433]
+            - cell [ref=f4e434]:
+              - link "Choose" [ref=f4e435] [cursor=pointer]:
+                - /url: /submit-press-release?package=lite
+            - cell [ref=f4e436]:
+              - link "Choose" [ref=f4e437] [cursor=pointer]:
+                - /url: /submit-press-release?package=growth
+            - cell [ref=f4e438]:
+              - link "Choose" [ref=f4e439] [cursor=pointer]:
+                - /url: /submit-press-release?package=pro
+            - cell [ref=f4e440]:
+              - link "Choose" [ref=f4e441] [cursor=pointer]:
+                - /url: /submit-press-release?package=premium-tier-1
+            - cell [ref=f4e442]:
+              - link "Choose" [ref=f4e443] [cursor=pointer]:
+                - /url: /submit-press-release?package=ultimate
+    - generic [ref=f4e445]:
+      - heading "Questions, answered" [level=2] [ref=f4e446]:
+        - generic [ref=f4e447]:
+          - generic [ref=f4e448]: Questions,
+          - strong [ref=f4e452]:
+            - generic [ref=f4e453]: answered
+      - generic [ref=f4e455]:
+        - generic [ref=f4e456]:
+          - button "01 What is a crypto press release?" [expanded] [ref=f4e457] [cursor=pointer]:
+            - generic [ref=f4e458]: "01"
+            - generic [ref=f4e459]: What is a crypto press release?
+          - paragraph [ref=f4e463]: A crypto press release is a short news-style article that announces something important about your Web3 or blockchain project. It is published across trusted crypto media sites to increase visibility and credibility.
+        - generic [ref=f4e464]:
+          - button "02 How does MediaX work?" [ref=f4e465] [cursor=pointer]:
+            - generic [ref=f4e466]: "02"
+            - generic [ref=f4e467]: How does MediaX work?
+          - paragraph [ref=f4e469]: Choose a plan, submit your press release or let us write it for you, and we will distribute it through our crypto PR distribution network. After it is live, we will send you a report with all placements and metrics.
+        - generic [ref=f4e470]:
+          - button "03 Where will my press release be published?" [ref=f4e471] [cursor=pointer]:
+            - generic [ref=f4e472]: "03"
+            - generic [ref=f4e473]: Where will my press release be published?
+          - paragraph [ref=f4e475]: Depending on your package, it will appear on outlets such as Cointelegraph, The Block, Decrypt, Bitcoin.com, Business Insider and AP News, plus hundreds of syndicated sites. Each package card lists its outlets, and the full network is on our Publications page.
+        - generic [ref=f4e476]:
+          - button "04 How much does a crypto press release cost?" [ref=f4e477] [cursor=pointer]:
+            - generic [ref=f4e478]: "04"
+            - generic [ref=f4e479]: How much does a crypto press release cost?
+          - paragraph [ref=f4e481]: Pricing depends on the package you choose, and current prices are on our pricing page. Every plan includes guaranteed publications, editorial assistance, SEO optimization and a metric report. Ask us about bulk pricing or a custom quote.
+        - button "Show all 10 questions" [ref=f4e482] [cursor=pointer]
+  - contentinfo [ref=f4e483]:
+    - generic [ref=f4e484]:
+      - heading "Ready to get featured?" [level=2] [ref=f4e485]:
+        - generic [ref=f4e486]:
+          - generic [ref=f4e487]: Ready
+          - generic [ref=f4e490]: to
+        - generic [ref=f4e493]:
+          - generic [ref=f4e494]: get
+          - strong [ref=f4e498]:
+            - generic [ref=f4e499]: featured?
+      - paragraph [ref=f4e501]: Get in touch with our crypto PR team and get your project up and running. We’ll get back to you within 24 hours.
+      - generic [ref=f4e502]:
+        - link "Get started" [ref=f4e503] [cursor=pointer]:
+          - /url: /submit-press-release
+          - generic [ref=f4e504]:
+            - generic [ref=f4e505]: Get started
+            - generic [aria-hidden] [ref=f4e506]: Get started
+        - link "Book a call" [ref=f4e507] [cursor=pointer]:
+          - /url: https://calendly.com/mediaxagency/30min
+          - generic [ref=f4e508]:
+            - generic [ref=f4e509]: Book a call
+            - generic [aria-hidden] [ref=f4e510]: Book a call
+      - generic [ref=f4e512]:
+        - heading "Get in touch" [level=4] [ref=f4e513]
+        - list [ref=f4e514]:
+          - listitem [ref=f4e515]:
+            - link "Contact us" [ref=f4e516] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=f4e517]:
+            - link "Track your order" [ref=f4e518] [cursor=pointer]:
+              - /url: /orders/track-status
+          - listitem [ref=f4e519]:
+            - link "Book a call" [ref=f4e520] [cursor=pointer]:
+              - /url: https://calendly.com/mediaxagency/30min
+          - listitem [ref=f4e521]:
+            - link "contact@mediax.agency" [ref=f4e522] [cursor=pointer]:
+              - /url: mailto:contact@mediax.agency
+          - listitem [ref=f4e523]:
+            - link "Telegram" [ref=f4e524] [cursor=pointer]:
+              - /url: https://t.me/MediaxPR
+          - listitem [ref=f4e525]:
+            - link "X" [ref=f4e526] [cursor=pointer]:
+              - /url: https://x.com/AgencyMediax
+          - listitem [ref=f4e527]:
+            - link "LinkedIn" [ref=f4e528] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/mediax-agencyy/
+      - generic [ref=f4e529]:
+        - generic [ref=f4e530]: © 2026 MediaX Agency. All rights reserved.
+        - generic [ref=f4e531]:
+          - link "Terms" [ref=f4e532] [cursor=pointer]:
+            - /url: /terms-condition
+          - text: ·
+          - link "Privacy" [ref=f4e533] [cursor=pointer]:
+            - /url: /privacy
+  - alert [ref=f4e534]
